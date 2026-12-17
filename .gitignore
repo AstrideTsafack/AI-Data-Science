@@ -27,7 +27,6 @@ credentials.json
 secrets.json
 
 # Datasets (review before publishing)
-*.csv
 *.parquet
 *.xlsx
 
