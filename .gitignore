@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+.vs/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Datasets (review before publishing)
+*.csv
+*.parquet
+*.xlsx
+
+# Trained models
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Build files
+build/
+dist/
+target/
+*.class
+*.jar
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
