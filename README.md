@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# AI and Data Science Projects
 
 
@@ -74,3 +75,6 @@ This repository is continuously being improved with additional documentation and
 
 These projects were developed as part of my Computer Science studies, with a focus on practical applications of artificial intelligence and data processing.
 
+=======
+# AI-Data-Science
+>>>>>>> e71fc2477b5807ec93bc90c48c5666e1789897c7
